@@ -1,0 +1,35 @@
+name: Update Live Telemetry SVG
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate telemetry.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          OUTPUT_PATH: telemetry.svg
+        run: python3 scripts/generate_telemetry.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet telemetry.svg; then
+            git add telemetry.svg
+            git commit -m "chore: update live telemetry.svg"
+            git push
+          else
+            echo "No changes to telemetry.svg"
+          fi
