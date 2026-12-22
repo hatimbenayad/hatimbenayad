@@ -1,4 +1,4 @@
-name: Update Live Telemetry SVG
+name: Update Live Telemetry & Profile SVGs
 
 on:
   schedule:
@@ -15,21 +15,26 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate telemetry.svg
+      - name: Generate live telemetry & cream profile SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
           OUTPUT_PATH: telemetry.svg
-        run: python3 scripts/generate_telemetry.py
+          COMMITS_OUT: theme-cream/commits-cream.svg
+          CONTRIBS_OUT: theme-cream/contributions-cream.svg
+          README_PATH: README.md
+        run: |
+          python3 scripts/generate_telemetry.py
+          python3 scripts/generate_cream_svgs.py
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet telemetry.svg; then
-            git add telemetry.svg
-            git commit -m "chore: update live telemetry.svg"
+          if ! git diff --quiet telemetry.svg theme-cream/commits-cream.svg theme-cream/contributions-cream.svg README.md; then
+            git add telemetry.svg theme-cream/commits-cream.svg theme-cream/contributions-cream.svg README.md
+            git commit -m "chore: update live profile SVGs"
             git push
           else
-            echo "No changes to telemetry.svg"
+            echo "No changes to live SVGs"
           fi

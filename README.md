@@ -34,17 +34,18 @@
 <details align="center">
   <summary><sub>View clickable PR links</sub></summary>
   <br/>
+  <!-- DYNAMIC-PR-LINKS:START -->
   <p>
-    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/595">nextlevelbuilder #595</a> ·
-    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/241">#241</a> ·
+    <a href="https://github.com/SPIN0ZAi/nup-extractor/pull/13">SPIN0ZAi/nup-extractor #13</a> ·
+    <a href="https://github.com/cathrynlavery/diagram-design/pull/542">cathrynlavery/diagram-design #542</a> ·
+    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pulls?q=is%3Apr+author%3Ahatimbenayad">nextlevelbuilder/ui-ux-pro-max-skill (2 PRs)</a> ·
+    <a href="https://github.com/kalil0321/reverse-api-engineer/pulls?q=is%3Apr+author%3Ahatimbenayad">kalil0321/reverse-api-engineer (2 PRs)</a> ·
     <a href="https://github.com/alphaXiv/OpenResearch/pulls?q=is%3Apr+author%3Ahatimbenayad">alphaXiv/OpenResearch (7 PRs)</a> ·
-    <a href="https://github.com/HiveForensics-AI/knolo-core/pulls?q=is%3Apr+author%3Ahatimbenayad">HiveForensics-AI/knolo-core (5 PRs)</a> ·
     <a href="https://github.com/pingdotgg/t3code/pull/60564">pingdotgg/t3code #60564</a> ·
     <a href="https://github.com/mixmark-io/turndown/pull/578">mixmark-io/turndown #578</a> ·
-    <a href="https://github.com/kalil0321/reverse-api-engineer/pull/259">reverse-api-engineer #259</a> ·
-    <a href="https://github.com/SPIN0ZAi/nup-extractor/pull/13">SPIN0ZAi/nup-extractor #13</a> ·
-    <a href="https://github.com/cathrynlavery/diagram-design/pull/542">diagram-design #542</a>
+    <a href="https://github.com/HiveForensics-AI/knolo-core/pulls?q=is%3Apr+author%3Ahatimbenayad">HiveForensics-AI/knolo-core (5 PRs)</a>
   </p>
+  <!-- DYNAMIC-PR-LINKS:END -->
 </details>
 
 <br/>
