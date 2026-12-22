@@ -13,6 +13,7 @@
 <div align="center">
   <p>AI &amp; Data Science student focused on <strong>ML experimentation</strong>, <strong>data pipelines</strong>, and <strong>practical automation</strong>.</p>
   <p>
+    <a href="https://hatim-ben-ayad-portfolio.vercel.app/">Portfolio</a> ·
     <a href="https://github.com/hatimbenayad">GitHub</a> ·
     <a href="https://www.linkedin.com/in/hatim-b-7ab405314">LinkedIn</a> ·
     <a href="mailto:hatimbenayad8@gmail.com">Email</a>
