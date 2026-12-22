@@ -2,6 +2,10 @@
   <img src="./banner.svg" alt="Hatim Benayad — AI and Data Science Banner" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./telemetry.svg" alt="Live Telemetry — AI & Data Science Matrix" width="100%" />
+</p>
+
 <div align="center">
   <p>AI &amp; Data Science student focused on <strong>ML experimentation</strong>, <strong>data pipelines</strong>, and <strong>practical automation</strong>.</p>
   <p>
