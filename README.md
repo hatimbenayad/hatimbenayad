@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="./telemetry.svg" alt="Live Telemetry — AI & Data Science Matrix" width="100%" />
+  <img src="./gemini-svg.svg" alt="Currently Learning — Core Academic Focus" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./telemetry.svg" alt="Commits and History" width="100%" />
 </p>
 
 <div align="center">
