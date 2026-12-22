@@ -260,8 +260,8 @@ def build_svg(user: dict, username: str) -> str:
   </defs>
 
   <!-- Pill Tag Above Card -->
-  <rect x="24" y="8" width="286" height="32" rx="6" fill="#0A192F" stroke="#1E3A5F" stroke-width="1" />
-  <text x="38" y="29" class="mono" font-size="13.5" font-weight="700" fill="#E2E8F0" letter-spacing="1.4">// LIVE TELEMETRY · GITHUB</text>
+  <rect x="24" y="8" width="256" height="32" rx="6" fill="#0A192F" stroke="#1E3A5F" stroke-width="1" />
+  <text x="38" y="29" class="mono" font-size="13.5" font-weight="700" fill="#E2E8F0" letter-spacing="1.4">// COMMITS AND HISTORY</text>
 
   <!-- Main Card Frame -->
   <rect x="24" y="54" width="1152" height="398" rx="14" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.5" />
@@ -270,7 +270,7 @@ def build_svg(user: dict, username: str) -> str:
   <circle cx="56" cy="82" r="5" fill="#38BDF8" />
   <circle cx="74" cy="82" r="5" fill="#0284C7" />
   <circle cx="92" cy="82" r="5" fill="#1E3A5F" />
-  <text x="114" y="87" class="mono" font-size="12.5" fill="#94A3B8" letter-spacing="1.6">// LIVE GITHUB TELEMETRY · @{escape(username)}</text>
+  <text x="114" y="87" class="mono" font-size="12.5" fill="#94A3B8" letter-spacing="1.6">// COMMITS AND HISTORY · @{escape(username)}</text>
   <text x="1144" y="87" class="mono" font-size="12" fill="#64748B" text-anchor="end" letter-spacing="1.4">SYNCED {today_str} UTC</text>
   <line x1="24" y1="108" x2="1176" y2="108" stroke="#132944" stroke-width="1" />
 
