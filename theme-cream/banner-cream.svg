@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-label="Hatim Benayad — AI &amp; Data Science">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-label="Hatim Ben Ayad — AI &amp; Data Science">
   <defs>
     <linearGradient id="bnBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FCFBF7" />
@@ -243,7 +243,7 @@
   <text x="862" y="43.5" class="sans" font-size="9.5" font-weight="500" fill="#9A9183" text-anchor="end" letter-spacing="2">HB // 01</text>
 
   <!-- Center Display Name -->
-  <text x="450" y="109" class="sans" font-size="40" font-weight="400" fill="#181613" text-anchor="middle" letter-spacing="11">HATIM BENAYAD</text>
+  <text x="450" y="109" class="sans" font-size="40" font-weight="400" fill="#181613" text-anchor="middle" letter-spacing="11">HATIM BEN AYAD</text>
 
   <!-- Gold Diamond Divider -->
   <polygon points="450,126 455,131 450,136 445,131" fill="#A67C2E" />

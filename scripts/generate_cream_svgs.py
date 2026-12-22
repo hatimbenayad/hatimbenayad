@@ -316,7 +316,7 @@ def build_commits_svg(user: dict, external_repo_count: int) -> str:
     kpi_ext = f"{external_repo_count} External Repos"
     kpi_repos_sub = f"{repo_count} public · {total_stars} stars"
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 336" width="900" height="336" role="img" aria-label="Hatim Benayad — Live Commits &amp; History">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 336" width="900" height="336" role="img" aria-label="Hatim Ben Ayad — Live Commits &amp; History">
   <defs>
     <linearGradient id="cmBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FCFBF7" />

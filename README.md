@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://hatim-ben-ayad-portfolio.vercel.app/">
-    <img src="./theme-cream/banner-cream.svg" alt="Hatim Benayad — AI &amp; Data Science Banner" width="100%" />
+    <img src="./theme-cream/banner-cream.svg" alt="Hatim Ben Ayad — AI &amp; Data Science Banner" width="100%" />
   </a>
 </p>
 
