@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-label="Hatim Benayad — AI &amp; Data Science">
+  <defs>
+    <linearGradient id="bnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFBF7" />
+      <stop offset="55%" stop-color="#FAF7F0" />
+      <stop offset="100%" stop-color="#F5F0E4" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="898" height="234" rx="14" fill="url(#bnBg)" stroke="#E3DCCB" stroke-width="1.25" />
+
+  <!-- Inner Architectural Hairline Frame -->
+  <rect x="18" y="18" width="864" height="200" rx="4" fill="none" stroke="#E8E1D1" stroke-width="1" />
+
+  <!-- Antique Gold Corner L-Brackets -->
+  <path d="M18 36V18h18" fill="none" stroke="#B0832D" stroke-width="1.8" stroke-linecap="square" />
+  <path d="M864 18h18v18" fill="none" stroke="#B0832D" stroke-width="1.8" stroke-linecap="square" />
+  <path d="M18 200v18h18" fill="none" stroke="#B0832D" stroke-width="1.8" stroke-linecap="square" />
+  <path d="M882 200v18h-18" fill="none" stroke="#B0832D" stroke-width="1.8" stroke-linecap="square" />
+
+  <!-- Architectural Dot Grid -->
+  <g>
+    <circle cx="38" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="60" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="82" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="104" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="126" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="148" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="170" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="192" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="214" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="236" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="258" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="280" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="302" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="324" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="346" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="368" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="390" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="412" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="434" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="456" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="478" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="500" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="522" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="544" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="566" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="588" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="610" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="632" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="654" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="676" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="698" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="720" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="742" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="764" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="786" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="808" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="830" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="852" cy="40" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="38" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="60" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="82" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="104" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="126" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="148" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="170" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="192" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="214" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="236" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="258" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="280" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="302" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="324" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="346" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="368" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="390" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="412" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="434" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="456" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="478" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="500" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="522" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="544" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="566" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="588" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="610" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="632" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="654" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="676" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="698" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="720" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="742" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="764" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="786" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="808" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="830" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="852" cy="58" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="38" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="60" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="82" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="104" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="126" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="148" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="170" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="192" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="720" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="742" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="764" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="786" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="808" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="830" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="852" cy="76" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="38" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="60" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="82" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="104" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="126" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="148" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="170" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="192" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="720" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="742" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="764" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="786" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="808" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="830" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="852" cy="94" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="38" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="60" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="82" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="104" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="126" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="148" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="170" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="192" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="720" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="742" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="764" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="786" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="808" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="830" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="852" cy="112" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="38" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="60" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="82" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="104" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="126" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="148" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="170" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="192" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="720" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="742" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="764" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="786" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="808" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="830" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="852" cy="130" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="38" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="60" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="82" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="104" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="126" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="148" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="170" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="192" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="720" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="742" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="764" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="786" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="808" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="830" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="852" cy="148" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="38" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="60" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="82" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="104" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="126" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="148" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="170" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="192" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="720" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="742" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="764" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="786" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="808" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="830" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="852" cy="166" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="38" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="60" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="82" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="104" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="126" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="148" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="170" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="192" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="214" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="236" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="258" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="280" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="302" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="324" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="346" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="368" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="390" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="412" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="434" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="456" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="478" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="500" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="522" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="544" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="566" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="588" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="610" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="632" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="654" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="676" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="698" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="720" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="742" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="764" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="786" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="808" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="830" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+    <circle cx="852" cy="184" r="0.9" fill="#DCD3C0" opacity="0.85" />
+  </g>
+
+  <!-- Subtle Bottom Dashed Rule -->
+  <line x1="46" y1="199" x2="854" y2="199" stroke="#DDD4C2" stroke-width="1" stroke-dasharray="2 6" />
+
+  <!-- Top Left Status Label -->
+  <circle cx="38" cy="40" r="6" fill="#B0832D" opacity="0.18" />
+  <circle cx="38" cy="40" r="3.2" fill="#A67C2E" />
+  <text x="52" y="43.5" class="sans" font-size="9.5" font-weight="600" fill="#8C8375" letter-spacing="2.2">AI &amp; DATA SCIENCE</text>
+
+  <!-- Top Right Index -->
+  <text x="862" y="43.5" class="sans" font-size="9.5" font-weight="500" fill="#9A9183" text-anchor="end" letter-spacing="2">HB // 01</text>
+
+  <!-- Center Display Name -->
+  <text x="450" y="109" class="sans" font-size="40" font-weight="400" fill="#181613" text-anchor="middle" letter-spacing="11">HATIM BENAYAD</text>
+
+  <!-- Gold Diamond Divider -->
+  <polygon points="450,126 455,131 450,136 445,131" fill="#A67C2E" />
+
+  <!-- Subtitle -->
+  <text x="450" y="160" class="sans" font-size="11.5" font-weight="500" fill="#524C43" text-anchor="middle" letter-spacing="3.2">ML EXPERIMENTATION  &#183;  DATA PIPELINES  &#183;  PRACTICAL AUTOMATION</text>
+</svg>

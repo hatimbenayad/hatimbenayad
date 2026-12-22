@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 548" width="900" height="548" role="img" aria-label="Hatim Benayad — Public Contributions">
+  <defs>
+    <linearGradient id="pcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFBF7" />
+      <stop offset="100%" stop-color="#F6F2E8" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="898" height="546" rx="14" fill="url(#pcBg)" stroke="#E3DCCB" stroke-width="1.25" />
+
+  <!-- Header -->
+  <g transform="translate(26, 20)">
+    <rect x="0" y="0" width="34" height="34" rx="9" fill="#FAF7F0" stroke="#DDD3BE" stroke-width="1" />
+    <!-- Git PR Icon -->
+    <circle cx="12.5" cy="12" r="2.2" fill="none" stroke="#A67C2E" stroke-width="1.5" />
+    <circle cx="12.5" cy="22" r="2.2" fill="none" stroke="#A67C2E" stroke-width="1.5" />
+    <circle cx="21.5" cy="22" r="2.2" fill="none" stroke="#A67C2E" stroke-width="1.5" />
+    <path d="M12.5 14.2v5.6M17.5 12h2a2 2 0 0 1 2 2v5.8" fill="none" stroke="#A67C2E" stroke-width="1.5" stroke-linecap="round" />
+
+    <text x="46" y="16" class="sans" font-size="14.5" font-weight="600" fill="#1C1915" letter-spacing="2.8">PUBLIC CONTRIBUTIONS</text>
+    <text x="46" y="31" class="sans" font-size="10" font-weight="500" fill="#8C8375" letter-spacing="1.8">OPEN-SOURCE PULL REQUESTS &amp; EXTERNAL REPOSITORY FIXES</text>
+  </g>
+
+  <!-- Top-Right Pill -->
+  <g transform="translate(734, 24)">
+    <rect x="0" y="0" width="140" height="26" rx="13" fill="#FDFCF9" stroke="#DFD5C0" stroke-width="1" />
+    <circle cx="16" cy="13" r="3" fill="#B0832D" />
+    <text x="27" y="16.5" class="sans" font-size="9.5" font-weight="600" fill="#6F675B" letter-spacing="1.5">08 REPOSITORIES</text>
+  </g>
+
+  <circle cx="27" cy="70" r="2" fill="#B0832D" />
+  <circle cx="873" cy="70" r="2" fill="#B0832D" />
+
+  <!-- Column Headers -->
+  <text x="54" y="102" class="sans" font-size="9.5" font-weight="600" fill="#9A9183" letter-spacing="1.8">REPOSITORY</text>
+  <text x="322" y="102" class="sans" font-size="9.5" font-weight="600" fill="#9A9183" letter-spacing="1.8">CONTRIBUTION</text>
+  <text x="786" y="102" class="sans" font-size="9.5" font-weight="600" fill="#9A9183" text-anchor="middle" letter-spacing="1.8">PULL REQUESTS</text>
+
+  <!-- Row 1: nextlevelbuilder/ui-ux-pro-max-skill (MERGED) -->
+  <g transform="translate(26, 118)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#B0832D" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">ui-ux-pro-max-skill</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">nextlevelbuilder/</text>
+    <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">Workspace-level Antigravity (AGENTS.md) &amp; Copilot instructions</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#595, #241</text>
+  </g>
+
+  <!-- Row 2: alphaXiv/OpenResearch -->
+  <g transform="translate(26, 168)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">OpenResearch</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">alphaXiv/</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">Status model, arrow-key recall, timestamps &amp; storage errors</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#1470, #1469, #1468, +4</text>
+  </g>
+
+  <!-- Row 3: HiveForensics-AI/knolo-core -->
+  <g transform="translate(26, 218)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">knolo-core</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">HiveForensics-AI/</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">V5 EQL fixes, bigint authority support &amp; CLI negation parsing</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#2005 &#8211; #2001</text>
+  </g>
+
+  <!-- Row 4: pingdotgg/t3code -->
+  <g transform="translate(26, 268)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">t3code</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">pingdotgg/</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">Server per-repo 404 cooldown for ThreadPullRequestService</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#60564</text>
+  </g>
+
+  <!-- Row 5: mixmark-io/turndown -->
+  <g transform="translate(26, 318)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">turndown</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">mixmark-io/</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">Convert &lt;br&gt; elements inside &lt;pre&gt;&lt;code&gt; blocks to newlines</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#578</text>
+  </g>
+
+  <!-- Row 6: kalil0321/reverse-api-engineer -->
+  <g transform="translate(26, 368)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">reverse-api-engineer</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">kalil0321/</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">Native Google Antigravity SDK backend &amp; retry/timeout handling</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#259, #258</text>
+  </g>
+
+  <!-- Row 7: SPIN0ZAi/nup-extractor (MERGED) -->
+  <g transform="translate(26, 418)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#B0832D" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">nup-extractor</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">SPIN0ZAi/</text>
+    <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">UI rendering refactor and updater hardening</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#13</text>
+  </g>
+
+  <!-- Row 8: cathrynlavery/diagram-design (MERGED) -->
+  <g transform="translate(26, 468)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#B0832D" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">diagram-design</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">cathrynlavery/</text>
+    <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">Anti-patterns documentation update</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#542</text>
+  </g>
+
+  <!-- Footer Legend -->
+  <circle cx="38" cy="530" r="3" fill="#B0832D" />
+  <text x="47" y="533.5" class="sans" font-size="10" fill="#8C8375">Merged</text>
+
+  <circle cx="105" cy="530" r="3" fill="#D5CBBA" />
+  <text x="114" y="533.5" class="sans" font-size="10" fill="#8C8375">Submitted / Open</text>
+
+  <text x="874" y="533.5" class="sans" font-size="10" fill="#9A9183" text-anchor="end">github.com/hatimbenayad</text>
+</svg>

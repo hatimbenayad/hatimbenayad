@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 452" width="900" height="452" role="img" aria-label="Hatim Benayad — Currently Learning">
+  <defs>
+    <linearGradient id="clBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFBF7" />
+      <stop offset="100%" stop-color="#F6F2E8" />
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4B572" />
+      <stop offset="100%" stop-color="#A67C2E" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="898" height="450" rx="14" fill="url(#clBg)" stroke="#E3DCCB" stroke-width="1.25" />
+
+  <!-- Header -->
+  <g transform="translate(26, 20)">
+    <rect x="0" y="0" width="34" height="34" rx="9" fill="#FAF7F0" stroke="#DDD3BE" stroke-width="1" />
+    <path d="M10.5 13l4.5 4-4.5 4M17 21.5h6.5" fill="none" stroke="#A67C2E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+
+    <text x="46" y="16" class="sans" font-size="14.5" font-weight="600" fill="#1C1915" letter-spacing="2.8">CURRENTLY LEARNING</text>
+    <text x="46" y="31" class="sans" font-size="10" font-weight="500" fill="#8C8375" letter-spacing="1.8">CORE ACADEMIC &amp; ENGINEERING FOCUS</text>
+  </g>
+
+  <!-- Top-Right Pill -->
+  <g transform="translate(726, 24)">
+    <rect x="0" y="0" width="148" height="26" rx="13" fill="#FDFCF9" stroke="#DFD5C0" stroke-width="1" />
+    <circle cx="16" cy="13" r="3" fill="#B0832D" />
+    <text x="27" y="16.5" class="sans" font-size="9.5" font-weight="600" fill="#6F675B" letter-spacing="1.4">ACTIVE TRACK &#183; 2026</text>
+  </g>
+
+  <circle cx="27" cy="70" r="2" fill="#B0832D" />
+  <circle cx="873" cy="70" r="2" fill="#B0832D" />
+
+  <!-- Top Row Left: Computer Architecture -->
+  <g transform="translate(26, 86)">
+    <rect x="0" y="0" width="416" height="162" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1" />
+    <rect x="18" y="18" width="38" height="38" rx="9" fill="#FAF7F0" stroke="#E2D9C5" stroke-width="1" />
+    <!-- CPU Icon -->
+    <rect x="30" y="30" width="14" height="14" rx="2" fill="none" stroke="#A67C2E" stroke-width="1.5" />
+    <rect x="34" y="34" width="6" height="6" rx="1" fill="#A67C2E" opacity="0.28" />
+    <path d="M33.5 26v4M40.5 26v4M33.5 44v4M40.5 44v4M26 33.5h4M26 40.5h4M44 33.5h4M44 40.5h4" stroke="#A67C2E" stroke-width="1.4" stroke-linecap="round" />
+
+    <text x="68" y="34" class="sans" font-size="14.5" font-weight="600" fill="#181613">Computer Architecture</text>
+    <text x="68" y="49" class="sans" font-size="10.5" fill="#9A9183">Low-level execution, scheduling &amp; hardware modeling</text>
+
+    <rect x="324" y="18" width="74" height="22" rx="11" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="361" y="32" class="sans" font-size="8.5" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1.2">SYSTEMS</text>
+
+    <circle cx="24" cy="83" r="2.2" fill="#B0832D" />
+    <text x="35" y="87" class="sans" font-size="11.5" fill="#47423B">Superscalar pipelines, Tomasulo &amp; static scheduling</text>
+
+    <circle cx="24" cy="108" r="2.2" fill="#B0832D" />
+    <text x="35" y="112" class="sans" font-size="11.5" fill="#47423B">MSI cache coherence &amp; memory consistency models</text>
+
+    <circle cx="24" cy="133" r="2.2" fill="#B0832D" />
+    <text x="35" y="137" class="sans" font-size="11.5" fill="#47423B">Processor power, energy &amp; latency trade-offs</text>
+  </g>
+
+  <!-- Top Row Right: ML & Computer Vision -->
+  <g transform="translate(458, 86)">
+    <rect x="0" y="0" width="416" height="162" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1" />
+    <rect x="18" y="18" width="38" height="38" rx="9" fill="#FAF7F0" stroke="#E2D9C5" stroke-width="1" />
+    <!-- Monitor Chart Icon -->
+    <rect x="27" y="28" width="20" height="14" rx="2" fill="none" stroke="#A67C2E" stroke-width="1.5" />
+    <path d="M31 38l3-4 3 2.5 4-5M34 45.5h6M37 42v3.5" fill="none" stroke="#A67C2E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <text x="68" y="34" class="sans" font-size="14.5" font-weight="600" fill="#181613">ML &amp; Computer Vision</text>
+    <text x="68" y="49" class="sans" font-size="10.5" fill="#9A9183">Applied experimentation, vision tracking &amp; local models</text>
+
+    <rect x="324" y="18" width="74" height="22" rx="11" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="361" y="32" class="sans" font-size="8.5" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1.2">AI / ML</text>
+
+    <circle cx="24" cy="83" r="2.2" fill="#B0832D" />
+    <text x="35" y="87" class="sans" font-size="11.5" fill="#47423B">Object detection &amp; trajectory tracking (YOLO / OpenCV)</text>
+
+    <circle cx="24" cy="108" r="2.2" fill="#B0832D" />
+    <text x="35" y="112" class="sans" font-size="11.5" fill="#47423B">CUDA-accelerated PyTorch training &amp; evaluation</text>
+
+    <circle cx="24" cy="133" r="2.2" fill="#B0832D" />
+    <text x="35" y="137" class="sans" font-size="11.5" fill="#47423B">Local-first speech synthesis &amp; generative media pipelines</text>
+  </g>
+
+  <!-- Bottom Row Card 1: Systems & UI -->
+  <g transform="translate(26, 264)">
+    <rect x="0" y="0" width="272" height="162" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1" />
+    <rect x="16" y="16" width="34" height="34" rx="8" fill="#FAF7F0" stroke="#E2D9C5" stroke-width="1" />
+    <rect x="25" y="25" width="6.5" height="6.5" rx="1.5" fill="none" stroke="#A67C2E" stroke-width="1.4" />
+    <rect x="34.5" y="25" width="6.5" height="6.5" rx="1.5" fill="none" stroke="#A67C2E" stroke-width="1.4" />
+    <rect x="25" y="34.5" width="6.5" height="6.5" rx="1.5" fill="none" stroke="#A67C2E" stroke-width="1.4" />
+    <rect x="34.5" y="34.5" width="6.5" height="6.5" rx="1.5" fill="none" stroke="#A67C2E" stroke-width="1.4" />
+
+    <text x="60" y="30" class="sans" font-size="13.5" font-weight="600" fill="#181613">Systems &amp; UI</text>
+    <text x="60" y="44" class="sans" font-size="9" font-weight="500" fill="#9A9183" letter-spacing="1.2">RUST &#183; REACT &#183; TYPESCRIPT</text>
+
+    <circle cx="22" cy="72" r="2" fill="#B0832D" />
+    <text x="32" y="75.5" class="sans" font-size="11" fill="#47423B">Native Rust workspaces (egui)</text>
+
+    <circle cx="22" cy="94" r="2" fill="#B0832D" />
+    <text x="32" y="97.5" class="sans" font-size="11" fill="#47423B">ConPTY &amp; terminal emulation</text>
+
+    <circle cx="22" cy="116" r="2" fill="#B0832D" />
+    <text x="32" y="119.5" class="sans" font-size="11" fill="#47423B">Interactive web visualizations</text>
+
+    <rect x="16" y="140" width="240" height="4" rx="2" fill="#ECE5D6" />
+    <rect x="16" y="140" width="186" height="4" rx="2" fill="url(#goldBar)" />
+  </g>
+
+  <!-- Bottom Row Card 2: Data Pipelines -->
+  <g transform="translate(314, 264)">
+    <rect x="0" y="0" width="272" height="162" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1" />
+    <rect x="16" y="16" width="34" height="34" rx="8" fill="#FAF7F0" stroke="#E2D9C5" stroke-width="1" />
+    <path d="M33 24l9 4.5-9 4.5-9-4.5L33 24zM24 33l9 4.5 9-4.5M24 37.5l9 4.5 9-4.5" fill="none" stroke="#A67C2E" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+
+    <text x="60" y="30" class="sans" font-size="13.5" font-weight="600" fill="#181613">Data Pipelines</text>
+    <text x="60" y="44" class="sans" font-size="9" font-weight="500" fill="#9A9183" letter-spacing="1.2">PYTHON &#183; ETL &#183; AUTOMATION</text>
+
+    <circle cx="22" cy="72" r="2" fill="#B0832D" />
+    <text x="32" y="75.5" class="sans" font-size="11" fill="#47423B">Structured ingestion &amp; parsing</text>
+
+    <circle cx="22" cy="94" r="2" fill="#B0832D" />
+    <text x="32" y="97.5" class="sans" font-size="11" fill="#47423B">Reproducible ML workflows</text>
+
+    <circle cx="22" cy="116" r="2" fill="#B0832D" />
+    <text x="32" y="119.5" class="sans" font-size="11" fill="#47423B">Automated rendering &amp; media ops</text>
+
+    <rect x="16" y="140" width="240" height="4" rx="2" fill="#ECE5D6" />
+    <rect x="16" y="140" width="204" height="4" rx="2" fill="url(#goldBar)" />
+  </g>
+
+  <!-- Bottom Row Card 3: Agentic Systems -->
+  <g transform="translate(602, 264)">
+    <rect x="0" y="0" width="272" height="162" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1" />
+    <rect x="16" y="16" width="34" height="34" rx="8" fill="#FAF7F0" stroke="#E2D9C5" stroke-width="1" />
+    <!-- Network Nodes Icon -->
+    <circle cx="27" cy="27" r="2.2" fill="none" stroke="#A67C2E" stroke-width="1.4" />
+    <circle cx="39" cy="27" r="2.2" fill="none" stroke="#A67C2E" stroke-width="1.4" />
+    <circle cx="27" cy="39" r="2.2" fill="none" stroke="#A67C2E" stroke-width="1.4" />
+    <circle cx="39" cy="39" r="2.2" fill="none" stroke="#A67C2E" stroke-width="1.4" />
+    <circle cx="33" cy="33" r="2" fill="#A67C2E" />
+    <path d="M28.6 28.6l3 3M37.4 28.6l-3 3M28.6 37.4l3-3M37.4 37.4l-3-3" stroke="#A67C2E" stroke-width="1.3" />
+
+    <text x="60" y="30" class="sans" font-size="13.5" font-weight="600" fill="#181613">Agentic Systems</text>
+    <text x="60" y="44" class="sans" font-size="9" font-weight="500" fill="#9A9183" letter-spacing="1.2">MULTI-AGENT &#183; MCP &#183; CLI</text>
+
+    <circle cx="22" cy="72" r="2" fill="#B0832D" />
+    <text x="32" y="75.5" class="sans" font-size="11" fill="#47423B">Parallel CLI agent orchestration</text>
+
+    <circle cx="22" cy="94" r="2" fill="#B0832D" />
+    <text x="32" y="97.5" class="sans" font-size="11" fill="#47423B">MCP server &amp; SDK integrations</text>
+
+    <circle cx="22" cy="116" r="2" fill="#B0832D" />
+    <text x="32" y="119.5" class="sans" font-size="11" fill="#47423B">Strict security boundary design</text>
+
+    <rect x="16" y="140" width="240" height="4" rx="2" fill="#ECE5D6" />
+    <rect x="16" y="140" width="176" height="4" rx="2" fill="url(#goldBar)" />
+  </g>
+</svg>

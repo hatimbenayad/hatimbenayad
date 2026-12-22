@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 308" width="900" height="308" role="img" aria-label="Hatim Benayad — Best Work">
+  <defs>
+    <linearGradient id="bwBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFBF7" />
+      <stop offset="100%" stop-color="#F6F2E8" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B0832D" />
+      <stop offset="100%" stop-color="#C99E48" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="898" height="306" rx="14" fill="url(#bwBg)" stroke="#E3DCCB" stroke-width="1.25" />
+
+  <!-- Header -->
+  <g transform="translate(26, 20)">
+    <rect x="0" y="0" width="34" height="34" rx="9" fill="#FAF7F0" stroke="#DDD3BE" stroke-width="1" />
+    <!-- Gold Star Icon -->
+    <path d="M17 8.5l2.35 4.76 5.25.76-3.8 3.7.9 5.23L17 20.48l-4.7 2.47.9-5.23-3.8-3.7 5.25-.76L17 8.5z" fill="none" stroke="#A67C2E" stroke-width="1.5" stroke-linejoin="round" />
+
+    <text x="46" y="16" class="sans" font-size="14.5" font-weight="600" fill="#1C1915" letter-spacing="2.8">BEST WORK</text>
+    <text x="46" y="31" class="sans" font-size="10" font-weight="500" fill="#8C8375" letter-spacing="1.8">SELECTED SYSTEMS &amp; LOCAL-FIRST AI ENGINEERING</text>
+  </g>
+
+  <!-- Top-Right Pill -->
+  <g transform="translate(744, 24)">
+    <rect x="0" y="0" width="130" height="26" rx="13" fill="#FDFCF9" stroke="#DFD5C0" stroke-width="1" />
+    <circle cx="16" cy="13" r="3" fill="#B0832D" />
+    <text x="27" y="16.5" class="sans" font-size="9.5" font-weight="600" fill="#6F675B" letter-spacing="1.6">02 FEATURED</text>
+  </g>
+
+  <!-- Subtle Header End Dots -->
+  <circle cx="27" cy="70" r="2" fill="#B0832D" />
+  <circle cx="873" cy="70" r="2" fill="#B0832D" />
+
+  <!-- Card 1: soctra -->
+  <g transform="translate(26, 86)">
+    <rect x="0" y="0" width="416" height="196" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1" />
+    <!-- Gold Top Accent Bar -->
+    <rect x="18" y="0" width="58" height="2.5" rx="1.25" fill="url(#goldAccent)" />
+
+    <!-- Icon + Title -->
+    <rect x="18" y="20" width="36" height="36" rx="9" fill="#FAF7F0" stroke="#E2D9C5" stroke-width="1" />
+    <rect x="28" y="31" width="16" height="14" rx="2.5" fill="none" stroke="#A67C2E" stroke-width="1.5" />
+    <polygon points="34.5,35 39.5,38 34.5,41" fill="#A67C2E" />
+
+    <text x="65" y="36" class="sans" font-size="16" font-weight="600" fill="#181613">soctra</text>
+    <text x="65" y="51" class="sans" font-size="10.5" fill="#9A9183">hatimbenayad/soctra</text>
+
+    <!-- Pills -->
+    <rect x="258" y="22" width="70" height="22" rx="11" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="293" y="36" class="sans" font-size="8.5" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1.1">FEATURED</text>
+
+    <rect x="334" y="22" width="64" height="22" rx="11" fill="#F6F3EC" stroke="#E3DCCB" stroke-width="1" />
+    <text x="366" y="36" class="sans" font-size="8.5" font-weight="600" fill="#6F675B" text-anchor="middle" letter-spacing="1.1">PYTHON</text>
+
+    <!-- Body Copy -->
+    <text x="18" y="84" class="sans" font-size="12" fill="#47423B">100% free, local-first AI content engine: transcribes social</text>
+    <text x="18" y="102" class="sans" font-size="12" fill="#47423B">videos, writes open-loop scripts, generates speech with</text>
+    <text x="18" y="120" class="sans" font-size="12" fill="#47423B">Kokoro TTS, mixes CC0 SFX, and renders 5 vertical 9:16</text>
+    <text x="18" y="138" class="sans" font-size="12" fill="#47423B">video modes using Remotion &amp; Blender 3D.</text>
+
+    <!-- Footer Divider & Tags -->
+    <line x1="18" y1="158" x2="398" y2="158" stroke="#EFEAE0" stroke-width="1" />
+    <text x="18" y="179" class="sans" font-size="10.5" fill="#8C8375">Kokoro TTS &#183; Remotion &#183; Blender 3D</text>
+    <text x="398" y="179" class="sans" font-size="9.5" font-weight="600" fill="#A67C2E" text-anchor="end" letter-spacing="1.1">LOCAL-FIRST &#8599;</text>
+  </g>
+
+  <!-- Card 2: Agemax -->
+  <g transform="translate(458, 86)">
+    <rect x="0" y="0" width="416" height="196" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1" />
+    <!-- Gold Top Accent Bar -->
+    <rect x="18" y="0" width="58" height="2.5" rx="1.25" fill="url(#goldAccent)" />
+
+    <!-- Icon + Title -->
+    <rect x="18" y="20" width="36" height="36" rx="9" fill="#FAF7F0" stroke="#E2D9C5" stroke-width="1" />
+    <rect x="27" y="30" width="18" height="16" rx="2.5" fill="none" stroke="#A67C2E" stroke-width="1.5" />
+    <path d="M31 35.5l3 2.5-3 2.5M36 41h4.5" fill="none" stroke="#A67C2E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <text x="65" y="36" class="sans" font-size="16" font-weight="600" fill="#181613">Agemax</text>
+    <text x="65" y="51" class="sans" font-size="10.5" fill="#9A9183">hatimbenayad/Agemax</text>
+
+    <!-- Pill -->
+    <rect x="342" y="22" width="56" height="22" rx="11" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="370" y="36" class="sans" font-size="8.5" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1.1">RUST</text>
+
+    <!-- Body Copy -->
+    <text x="18" y="84" class="sans" font-size="12" fill="#47423B">Native Windows terminal workspace &amp; multi-agent mission</text>
+    <text x="18" y="102" class="sans" font-size="12" fill="#47423B">control built in Rust (eframe/egui + ConPTY +</text>
+    <text x="18" y="120" class="sans" font-size="12" fill="#47423B">alacritty_terminal) for running and coordinating parallel</text>
+    <text x="18" y="138" class="sans" font-size="12" fill="#47423B">Antigravity CLI sessions under a strict security boundary.</text>
+
+    <!-- Footer Divider & Tags -->
+    <line x1="18" y1="158" x2="398" y2="158" stroke="#EFEAE0" stroke-width="1" />
+    <text x="18" y="179" class="sans" font-size="10.5" fill="#8C8375">egui &#183; ConPTY &#183; alacritty_terminal</text>
+    <text x="398" y="179" class="sans" font-size="9.5" font-weight="600" fill="#A67C2E" text-anchor="end" letter-spacing="1.1">NATIVE WIN32 &#8599;</text>
+  </g>
+</svg>
