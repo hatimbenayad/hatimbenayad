@@ -43,6 +43,17 @@
   <g transform="translate(26, 118)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#B0832D" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">reverse-api-engineer</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">kalil0321/</text>
+    <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">feat(sdk): add native Google Antigravity (Gemini) SDK bac…</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#259, #258</text>
+  </g>
+  <g transform="translate(26, 168)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#B0832D" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">nup-extractor</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">SPIN0ZAi/</text>
     <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
@@ -51,8 +62,8 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#13</text>
   </g>
-  <g transform="translate(26, 168)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+  <g transform="translate(26, 218)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#B0832D" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">diagram-design</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">cathrynlavery/</text>
@@ -62,8 +73,8 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#542</text>
   </g>
-  <g transform="translate(26, 218)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+  <g transform="translate(26, 268)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#B0832D" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">ui-ux-pro-max-skill</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">nextlevelbuilder/</text>
@@ -73,17 +84,17 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#595, #241</text>
   </g>
-  <g transform="translate(26, 268)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">reverse-api-engineer</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">kalil0321/</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">feat(sdk): add native Google Antigravity (Gemini) SDK bac…</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#259, #258</text>
-  </g>
   <g transform="translate(26, 318)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">knolo-core</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">HiveForensics-AI/</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(evidence-gate): accept bigint authority metadata for…</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#2005, #2004, +3</text>
+  </g>
+  <g transform="translate(26, 368)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">OpenResearch</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">alphaXiv/</text>
@@ -91,8 +102,8 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#1470, #1469, +5</text>
   </g>
-  <g transform="translate(26, 368)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+  <g transform="translate(26, 418)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">t3code</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">pingdotgg/</text>
@@ -100,23 +111,14 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#60564</text>
   </g>
-  <g transform="translate(26, 418)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+  <g transform="translate(26, 468)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">turndown</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">mixmark-io/</text>
     <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">Convert &lt;br&gt; elements inside &lt;pre&gt;&lt;code&gt; blocks to newlin…</text>
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#578</text>
-  </g>
-  <g transform="translate(26, 468)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">knolo-core</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">HiveForensics-AI/</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(evidence-gate): accept bigint authority metadata for…</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#2005, #2004, +3</text>
   </g>
 
   <!-- Footer Legend -->

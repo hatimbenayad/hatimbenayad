@@ -26,35 +26,35 @@
   <circle cx="74" cy="82" r="5" fill="#0284C7" />
   <circle cx="92" cy="82" r="5" fill="#1E3A5F" />
   <text x="114" y="87" class="mono" font-size="12.5" fill="#94A3B8" letter-spacing="1.6">// COMMITS AND HISTORY · @hatimbenayad</text>
-  <text x="1144" y="87" class="mono" font-size="12" fill="#64748B" text-anchor="end" letter-spacing="1.4">SYNCED 2026-12-22 UTC</text>
+  <text x="1144" y="87" class="mono" font-size="12" fill="#64748B" text-anchor="end" letter-spacing="1.4">SYNCED 2026-12-23 UTC</text>
   <line x1="24" y1="108" x2="1176" y2="108" stroke="#132944" stroke-width="1" />
 
   <!-- 4 Live KPI Columns -->
   <g>
-    <text x="64" y="150" class="sans" font-size="38" font-weight="800" fill="#38BDF8">1,268</text>
+    <text x="64" y="150" class="sans" font-size="38" font-weight="800" fill="#38BDF8">1,297</text>
     <text x="64" y="170" class="mono" font-size="11.5" fill="#E2E8F0" letter-spacing="1.2">CONTRIBUTIONS (52W)</text>
-    <text x="64" y="186" class="mono" font-size="11" fill="#64748B">511 commits · 79 PRs · 165 issues</text>
+    <text x="64" y="186" class="mono" font-size="11" fill="#64748B">527 commits · 80 PRs · 165 issues</text>
   </g>
   <line x1="335" y1="122" x2="335" y2="190" stroke="#1E3A5F" stroke-dasharray="2 4" />
 
   <g>
-    <text x="368" y="150" class="sans" font-size="38" font-weight="800" fill="#F8FAFC">30</text>
+    <text x="368" y="150" class="sans" font-size="38" font-weight="800" fill="#F8FAFC">31</text>
     <text x="368" y="170" class="mono" font-size="11.5" fill="#E2E8F0" letter-spacing="1.2">PUBLIC REPOS</text>
-    <text x="368" y="186" class="mono" font-size="11" fill="#64748B">3 stars · 6 followers</text>
+    <text x="368" y="186" class="mono" font-size="11" fill="#64748B">4 stars · 7 followers</text>
   </g>
   <line x1="620" y1="122" x2="620" y2="190" stroke="#1E3A5F" stroke-dasharray="2 4" />
 
   <g>
-    <text x="654" y="150" class="sans" font-size="38" font-weight="800" fill="#F8FAFC">112d</text>
+    <text x="654" y="150" class="sans" font-size="38" font-weight="800" fill="#F8FAFC">114d</text>
     <text x="654" y="170" class="mono" font-size="11.5" fill="#E2E8F0" letter-spacing="1.2">ACTIVE DAYS</text>
-    <text x="654" y="186" class="mono" font-size="11" fill="#64748B">streak 2d · best 25d</text>
+    <text x="654" y="186" class="mono" font-size="11" fill="#64748B">streak 3d · best 25d</text>
   </g>
   <line x1="895" y1="122" x2="895" y2="190" stroke="#1E3A5F" stroke-dasharray="2 4" />
 
   <g>
     <text x="928" y="150" class="sans" font-size="32" font-weight="800" fill="#7DD3FC">TypeScript</text>
     <text x="928" y="170" class="mono" font-size="11.5" fill="#E2E8F0" letter-spacing="1.2">TOP LANGUAGE</text>
-    <text x="928" y="186" class="mono" font-size="11" fill="#64748B">33.3% of public code</text>
+    <text x="928" y="186" class="mono" font-size="11" fill="#64748B">33.1% of public code</text>
   </g>
 
   <!-- Contribution Matrix Header -->
@@ -229,13 +229,13 @@
     <rect x="474.0" y="272.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="474.0" y="290.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="474.0" y="308.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
-    <rect x="474.0" y="326.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
-    <rect x="474.0" y="344.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
+    <rect x="474.0" y="326.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
+    <rect x="474.0" y="344.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="494.5" y="236.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="494.5" y="254.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="494.5" y="272.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
-    <rect x="494.5" y="290.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
-    <rect x="494.5" y="308.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
+    <rect x="494.5" y="290.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
+    <rect x="494.5" y="308.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="494.5" y="326.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="494.5" y="344.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="515.0" y="236.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
@@ -244,8 +244,8 @@
     <rect x="515.0" y="290.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
     <rect x="515.0" y="308.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
     <rect x="515.0" y="326.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
-    <rect x="515.0" y="344.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
-    <rect x="535.5" y="236.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
+    <rect x="515.0" y="344.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
+    <rect x="535.5" y="236.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="535.5" y="254.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="535.5" y="272.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="535.5" y="290.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
@@ -300,7 +300,7 @@
     <rect x="679.0" y="290.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
     <rect x="679.0" y="308.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="679.0" y="326.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
-    <rect x="679.0" y="344.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
+    <rect x="679.0" y="344.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
     <rect x="699.5" y="236.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
     <rect x="699.5" y="254.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="699.5" y="272.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
@@ -443,31 +443,32 @@
     <rect x="1089.0" y="344.0" width="14" height="14" rx="2.5" fill="#0284C7"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.24s" repeatCount="indefinite" /></rect>
     <rect x="1109.5" y="236.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="1109.5" y="254.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
-    <rect x="1109.5" y="272.0" width="14" height="14" rx="2.5" fill="#1B4E82"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.14s" repeatCount="indefinite" /></rect>
+    <rect x="1109.5" y="272.0" width="14" height="14" rx="2.5" fill="#0284C7"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.14s" repeatCount="indefinite" /></rect>
+    <rect x="1109.5" y="290.0" width="14" height="14" rx="2.5" fill="#1B4E82"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.18s" repeatCount="indefinite" /></rect>
   </g>
 
   <!-- Language Mix Bar -->
   <text x="64" y="384" class="mono" font-size="11.5" fill="#94A3B8" letter-spacing="1.4">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
   <rect x="64" y="396" width="1072" height="10" rx="5" fill="#0B192C" />
   <g clip-path="url(#stackBarClip)">
-    <rect x="64.0" y="396" width="357.0" height="10" fill="#F8FAFC" />
-    <rect x="421.0" y="396" width="174.7" height="10" fill="#94A3B8" />
-    <rect x="595.7" y="396" width="171.7" height="10" fill="#38BDF8" />
-    <rect x="767.4" y="396" width="121.9" height="10" fill="#0284C7" />
-    <rect x="889.3" y="396" width="246.7" height="10" fill="#1B4E82" />
+    <rect x="64.0" y="396" width="355.3" height="10" fill="#F8FAFC" />
+    <rect x="419.3" y="396" width="173.9" height="10" fill="#94A3B8" />
+    <rect x="593.2" y="396" width="170.9" height="10" fill="#38BDF8" />
+    <rect x="764.1" y="396" width="121.3" height="10" fill="#0284C7" />
+    <rect x="885.4" y="396" width="250.6" height="10" fill="#1B4E82" />
   </g>
 
   <!-- Legend -->
   <g class="mono" font-size="11.5" fill="#CBD5E1">
     <circle cx="70.0" cy="428" r="4.5" fill="#F8FAFC" />
-    <text x="82.0" y="432">TypeScript 33.3%</text>
+    <text x="82.0" y="432">TypeScript 33.1%</text>
     <circle cx="234.4" cy="428" r="4.5" fill="#94A3B8" />
-    <text x="246.4" y="432">Rust 16.3%</text>
+    <text x="246.4" y="432">Rust 16.2%</text>
     <circle cx="354.4" cy="428" r="4.5" fill="#38BDF8" />
-    <text x="366.4" y="432">Java 16.0%</text>
+    <text x="366.4" y="432">Java 15.9%</text>
     <circle cx="474.4" cy="428" r="4.5" fill="#0284C7" />
-    <text x="486.4" y="432">HTML 11.4%</text>
+    <text x="486.4" y="432">HTML 11.3%</text>
     <circle cx="594.4" cy="428" r="4.5" fill="#1B4E82" />
-    <text x="606.4" y="432">Other 23.0%</text>
+    <text x="606.4" y="432">Other 23.4%</text>
   </g>
 </svg>
