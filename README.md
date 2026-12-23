@@ -40,6 +40,7 @@
     <a href="https://github.com/SPIN0ZAi/nup-extractor/pull/13">SPIN0ZAi/nup-extractor #13</a> ·
     <a href="https://github.com/cathrynlavery/diagram-design/pull/542">cathrynlavery/diagram-design #542</a> ·
     <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pulls?q=is%3Apr+author%3Ahatimbenayad">nextlevelbuilder/ui-ux-pro-max-skill (2 PRs)</a> ·
+    <a href="https://github.com/yagobski/agentleak/pulls?q=is%3Apr+author%3Ahatimbenayad">yagobski/agentleak (2 PRs)</a> ·
     <a href="https://github.com/HiveForensics-AI/knolo-core/pulls?q=is%3Apr+author%3Ahatimbenayad">HiveForensics-AI/knolo-core (5 PRs)</a> ·
     <a href="https://github.com/alphaXiv/OpenResearch/pulls?q=is%3Apr+author%3Ahatimbenayad">alphaXiv/OpenResearch (7 PRs)</a> ·
     <a href="https://github.com/pingdotgg/t3code/pull/60564">pingdotgg/t3code #60564</a> ·
