@@ -42,10 +42,10 @@
     <a href="https://github.com/SPIN0ZAi/nup-extractor/pull/13">SPIN0ZAi/nup-extractor #13</a> ·
     <a href="https://github.com/cathrynlavery/diagram-design/pull/542">cathrynlavery/diagram-design #542</a> ·
     <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pulls?q=is%3Apr+author%3Ahatimbenayad">nextlevelbuilder/ui-ux-pro-max-skill (2 PRs)</a> ·
+    <a href="https://github.com/vulpi-apps/js/pull/52">vulpi-apps/js #52</a> ·
     <a href="https://github.com/pingdotgg/t3code/pull/60564">pingdotgg/t3code #60564</a> ·
     <a href="https://github.com/SREGym/SREGym/pull/1288">SREGym/SREGym #1288</a> ·
-    <a href="https://github.com/icebear0828/codex-proxy/pull/913">icebear0828/codex-proxy #913</a> ·
-    <a href="https://github.com/vulpi-apps/js/pull/52">vulpi-apps/js #52</a>
+    <a href="https://github.com/icebear0828/codex-proxy/pull/913">icebear0828/codex-proxy #913</a>
   </p>
   <!-- DYNAMIC-PR-LINKS:END -->
 </details>
