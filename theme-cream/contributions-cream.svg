@@ -43,6 +43,17 @@
   <g transform="translate(26, 118)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#B0832D" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">agentleak</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">yagobski/</text>
+    <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(passport_mrz): tolerate OCR whitespace and redact ful…</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#162, #157, #156</text>
+  </g>
+  <g transform="translate(26, 168)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#B0832D" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">algo-solutions</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">Huerte/</text>
     <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
@@ -50,17 +61,6 @@
     <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">docs(python): add one-line docstring to valid_braces in p…</text>
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#751</text>
-  </g>
-  <g transform="translate(26, 168)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#B0832D" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">agentleak</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">yagobski/</text>
-    <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
-    <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">feat(detectors): recognise the Finnish personal identity…</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#157, #156, #162</text>
   </g>
   <g transform="translate(26, 218)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
@@ -109,11 +109,11 @@
   <g transform="translate(26, 418)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">codex-proxy</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">icebear0828/</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(models): refresh on account changes, prune orphaned p…</text>
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">t3code</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">pingdotgg/</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(server): add per-repository 404 cooldown to ThreadPul…</text>
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#913</text>
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#60564</text>
   </g>
   <g transform="translate(26, 468)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
@@ -127,20 +127,20 @@
   <g transform="translate(26, 518)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">codex-proxy</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">icebear0828/</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(models): refresh on account changes, prune orphaned p…</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#913</text>
+  </g>
+  <g transform="translate(26, 568)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">js</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">vulpi-apps/</text>
     <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(api): preserve end-frame payload in Channel and creat…</text>
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#52</text>
-  </g>
-  <g transform="translate(26, 568)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">t3code</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">pingdotgg/</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(server): add per-repository 404 cooldown to ThreadPul…</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#60564</text>
   </g>
 
   <!-- Footer Legend -->
