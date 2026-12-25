@@ -32,7 +32,7 @@
   <!-- 4 Live KPI Columns -->
   <g transform="translate(38, 95)">
     <text x="0" y="0" class="sans" font-size="9" font-weight="600" fill="#9A9183" letter-spacing="1.6">CONTRIBUTIONS (52W)</text>
-    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">1,375</text>
+    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">1,376</text>
     <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">116d active · 5d streak</text>
   </g>
   <line x1="242" y1="86" x2="242" y2="128" stroke="#E0D7C5" stroke-width="1" stroke-dasharray="2 4" />
