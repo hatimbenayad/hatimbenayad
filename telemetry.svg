@@ -26,7 +26,7 @@
   <circle cx="74" cy="82" r="5" fill="#0284C7" />
   <circle cx="92" cy="82" r="5" fill="#1E3A5F" />
   <text x="114" y="87" class="mono" font-size="12.5" fill="#94A3B8" letter-spacing="1.6">// COMMITS AND HISTORY · @hatimbenayad</text>
-  <text x="1144" y="87" class="mono" font-size="12" fill="#64748B" text-anchor="end" letter-spacing="1.4">SYNCED 2026-12-25 UTC</text>
+  <text x="1144" y="87" class="mono" font-size="12" fill="#64748B" text-anchor="end" letter-spacing="1.4">SYNCED 2026-12-26 UTC</text>
   <line x1="24" y1="108" x2="1176" y2="108" stroke="#132944" stroke-width="1" />
 
   <!-- 4 Live KPI Columns -->
@@ -447,6 +447,7 @@
     <rect x="1109.5" y="290.0" width="14" height="14" rx="2.5" fill="#1B4E82"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.18s" repeatCount="indefinite" /></rect>
     <rect x="1109.5" y="308.0" width="14" height="14" rx="2.5" fill="#38BDF8"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.22s" repeatCount="indefinite" /></rect>
     <rect x="1109.5" y="326.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
+    <rect x="1109.5" y="344.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
   </g>
 
   <!-- Language Mix Bar -->
