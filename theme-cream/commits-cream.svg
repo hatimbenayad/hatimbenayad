@@ -40,7 +40,7 @@
   <g transform="translate(264, 95)">
     <text x="0" y="0" class="sans" font-size="9" font-weight="600" fill="#9A9183" letter-spacing="1.6">OPEN SOURCE</text>
     <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">13 External Repos</text>
-    <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">32 public · 9 stars</text>
+    <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">32 public · 10 stars</text>
   </g>
   <line x1="466" y1="86" x2="466" y2="128" stroke="#E0D7C5" stroke-width="1" stroke-dasharray="2 4" />
 
