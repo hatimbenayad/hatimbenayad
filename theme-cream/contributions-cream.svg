@@ -43,6 +43,28 @@
   <g transform="translate(26, 118)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#B0832D" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">glowing-lilies</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">SPIN0ZAi/</text>
+    <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix: limit cached uploaded photos to the 3 most recent</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#10, #9</text>
+  </g>
+  <g transform="translate(26, 168)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#B0832D" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">SREGym</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">SREGym/</text>
+    <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
+    <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(stratus): route unsubmitted plain-text responses to f…</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#1288</text>
+  </g>
+  <g transform="translate(26, 218)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#B0832D" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">agentleak</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">yagobski/</text>
     <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
@@ -51,7 +73,7 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#162, #157, #156</text>
   </g>
-  <g transform="translate(26, 168)">
+  <g transform="translate(26, 268)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#B0832D" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">algo-solutions</text>
@@ -62,7 +84,7 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#751</text>
   </g>
-  <g transform="translate(26, 218)">
+  <g transform="translate(26, 318)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#B0832D" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">reverse-api-engineer</text>
@@ -72,24 +94,6 @@
     <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">feat(sdk): add native Google Antigravity (Gemini) SDK bac…</text>
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#259, #258</text>
-  </g>
-  <g transform="translate(26, 268)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">glowing-lilies</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">SPIN0ZAi/</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix: limit cached uploaded photos to the 3 most recent</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#10, #9</text>
-  </g>
-  <g transform="translate(26, 318)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">SREGym</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">SREGym/</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(stratus): route unsubmitted plain-text responses to f…</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#1288</text>
   </g>
   <g transform="translate(26, 368)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
