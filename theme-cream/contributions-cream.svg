@@ -28,7 +28,7 @@
   <g transform="translate(734, 24)">
     <rect x="0" y="0" width="140" height="26" rx="13" fill="#FDFCF9" stroke="#DFD5C0" stroke-width="1" />
     <circle cx="16" cy="13" r="3" fill="#B0832D" />
-    <text x="27" y="16.5" class="sans" font-size="9.5" font-weight="600" fill="#6F675B" letter-spacing="1.5">10 REPOSITORIES</text>
+    <text x="27" y="16.5" class="sans" font-size="9.5" font-weight="600" fill="#6F675B" letter-spacing="1.5">11 REPOSITORIES</text>
   </g>
 
   <circle cx="27" cy="70" r="2" fill="#B0832D" />
@@ -76,14 +76,23 @@
   <g transform="translate(26, 268)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
+    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">glowing-lilies</text>
+    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">SPIN0ZAi/</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix: limit cached uploaded photos to the 3 most recent</text>
+    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#10, #9</text>
+  </g>
+  <g transform="translate(26, 318)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">SREGym</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">SREGym/</text>
     <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(stratus): route unsubmitted plain-text responses to f…</text>
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#1288</text>
   </g>
-  <g transform="translate(26, 318)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+  <g transform="translate(26, 368)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">js</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">vulpi-apps/</text>
@@ -91,8 +100,8 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#52</text>
   </g>
-  <g transform="translate(26, 368)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+  <g transform="translate(26, 418)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">t3code</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">pingdotgg/</text>
@@ -100,8 +109,8 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#60564</text>
   </g>
-  <g transform="translate(26, 418)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+  <g transform="translate(26, 468)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">codex-proxy</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">icebear0828/</text>
@@ -109,8 +118,8 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#913</text>
   </g>
-  <g transform="translate(26, 468)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
+  <g transform="translate(26, 518)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">OpenResearch</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">alphaXiv/</text>
@@ -118,23 +127,14 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#1470, #1469, +5</text>
   </g>
-  <g transform="translate(26, 518)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
+  <g transform="translate(26, 568)">
+    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">knolo-core</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">HiveForensics-AI/</text>
     <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(evidence-gate): accept bigint authority metadata for…</text>
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#2005, #2004, +3</text>
-  </g>
-  <g transform="translate(26, 568)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">turndown</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">mixmark-io/</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">Convert &lt;br&gt; elements inside &lt;pre&gt;&lt;code&gt; blocks to newlin…</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#578</text>
   </g>
 
   <!-- Footer Legend -->

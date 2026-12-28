@@ -26,20 +26,20 @@
   <circle cx="26" cy="57" r="3.4" fill="#B0832D" />
   <circle cx="39" cy="57" r="3.4" fill="#CEBF9F" />
   <circle cx="52" cy="57" r="3.4" fill="#E3DAC8" />
-  <text x="862" y="60.5" class="sans" font-size="9.5" font-weight="600" fill="#9A9183" text-anchor="end" letter-spacing="1.8">52-WEEK LIVE MATRIX &#183; SYNCED 2026-12-27</text>
+  <text x="862" y="60.5" class="sans" font-size="9.5" font-weight="600" fill="#9A9183" text-anchor="end" letter-spacing="1.8">52-WEEK LIVE MATRIX &#183; SYNCED 2026-12-28</text>
   <line x1="2" y1="75" x2="898" y2="75" stroke="#EAE3D4" stroke-width="1" />
 
   <!-- 4 Live KPI Columns -->
   <g transform="translate(38, 95)">
     <text x="0" y="0" class="sans" font-size="9" font-weight="600" fill="#9A9183" letter-spacing="1.6">CONTRIBUTIONS (52W)</text>
-    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">1,521</text>
-    <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">118d active · 7d streak</text>
+    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">1,527</text>
+    <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">119d active · 8d streak</text>
   </g>
   <line x1="242" y1="86" x2="242" y2="128" stroke="#E0D7C5" stroke-width="1" stroke-dasharray="2 4" />
 
   <g transform="translate(264, 95)">
     <text x="0" y="0" class="sans" font-size="9" font-weight="600" fill="#9A9183" letter-spacing="1.6">OPEN SOURCE</text>
-    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">10 External Repos</text>
+    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">11 External Repos</text>
     <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">33 public · 11 stars</text>
   </g>
   <line x1="466" y1="86" x2="466" y2="128" stroke="#E0D7C5" stroke-width="1" stroke-dasharray="2 4" />
@@ -430,7 +430,7 @@
     <rect x="817.1" y="199.7" width="12.2" height="12.2" rx="2.6" fill="#EFECE4"></rect>
     <rect x="817.1" y="215.6" width="12.2" height="12.2" rx="2.6" fill="#D4B679"></rect>
     <rect x="817.1" y="231.5" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
-    <rect x="817.1" y="247.4" width="12.2" height="12.2" rx="2.6" fill="#D4B679"></rect>
+    <rect x="817.1" y="247.4" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
     <rect x="833.0" y="152.0" width="12.2" height="12.2" rx="2.6" fill="#EFECE4"></rect>
     <rect x="833.0" y="167.9" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
     <rect x="833.0" y="183.8" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
@@ -439,15 +439,16 @@
     <rect x="833.0" y="231.5" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
     <rect x="833.0" y="247.4" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
     <rect x="848.9" y="152.0" width="12.2" height="12.2" rx="2.6" fill="#8B631E"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="-2.55s" repeatCount="indefinite" /></rect>
+    <rect x="848.9" y="167.9" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
   </g>
 
   <!-- Live Segmented Language Bar -->
   <g clip-path="url(#langClip)">
-    <rect x="38.0" y="282" width="327.2" height="6.5" fill="#1C1915" />
-    <rect x="365.2" y="282" width="117.6" height="6.5" fill="#B48938" />
-    <rect x="482.8" y="282" width="115.5" height="6.5" fill="#D6B778" />
-    <rect x="598.3" y="282" width="83.6" height="6.5" fill="#8E867B" />
-    <rect x="681.9" y="282" width="180.1" height="6.5" fill="#DCD4C4" />
+    <rect x="38.0" y="282" width="327.5" height="6.5" fill="#1C1915" />
+    <rect x="365.5" y="282" width="117.5" height="6.5" fill="#B48938" />
+    <rect x="483.0" y="282" width="115.5" height="6.5" fill="#D6B778" />
+    <rect x="598.5" y="282" width="83.6" height="6.5" fill="#8E867B" />
+    <rect x="682.1" y="282" width="179.9" height="6.5" fill="#DCD4C4" />
   </g>
 
   <!-- Live Language Legend -->
@@ -461,6 +462,6 @@
     <circle cx="416.4" cy="306.5" r="3.2" fill="#8E867B" />
     <text x="425.4" y="310" class="sans" font-size="10.5" fill="#47423B">HTML <tspan fill="#9A9183">10.1%</tspan></text>
     <circle cx="528.4" cy="306.5" r="3.2" fill="#DCD4C4" />
-    <text x="537.4" y="310" class="sans" font-size="10.5" fill="#47423B">Other <tspan fill="#9A9183">21.9%</tspan></text>
+    <text x="537.4" y="310" class="sans" font-size="10.5" fill="#47423B">Other <tspan fill="#9A9183">21.8%</tspan></text>
   </g>
 </svg>
