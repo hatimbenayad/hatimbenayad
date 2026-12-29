@@ -119,7 +119,11 @@ def fetch_external_prs(username: str, token: str | None) -> list[dict]:
         pr_info = item.get("pull_request") or {}
         is_merged = bool(pr_info.get("merged_at"))
         pr_state = item.get("state", "open")
-        # Skip closed-without-merge unless it's the only PR in that repo
+        # Exclude closed-without-merge PRs and trivial docstring-only repos from profile showcase
+        if not is_merged and pr_state != "open":
+            continue
+        if full_name.lower() in {"huerte/algo-solutions"}:
+            continue
         num = int(item["number"])
         title = clean_title(item.get("title", ""))
         html_url = item.get("html_url", f"https://github.com/{full_name}/pull/{num}")
