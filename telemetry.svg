@@ -31,14 +31,14 @@
 
   <!-- 4 Live KPI Columns -->
   <g>
-    <text x="64" y="150" class="sans" font-size="38" font-weight="800" fill="#38BDF8">1,557</text>
+    <text x="64" y="150" class="sans" font-size="38" font-weight="800" fill="#38BDF8">1,649</text>
     <text x="64" y="170" class="mono" font-size="11.5" fill="#E2E8F0" letter-spacing="1.2">CONTRIBUTIONS (52W)</text>
-    <text x="64" y="186" class="mono" font-size="11" fill="#64748B">635 commits · 167 PRs · 212 issues</text>
+    <text x="64" y="186" class="mono" font-size="11" fill="#64748B">700 commits · 182 PRs · 212 issues</text>
   </g>
   <line x1="335" y1="122" x2="335" y2="190" stroke="#1E3A5F" stroke-dasharray="2 4" />
 
   <g>
-    <text x="368" y="150" class="sans" font-size="38" font-weight="800" fill="#F8FAFC">34</text>
+    <text x="368" y="150" class="sans" font-size="38" font-weight="800" fill="#F8FAFC">45</text>
     <text x="368" y="170" class="mono" font-size="11.5" fill="#E2E8F0" letter-spacing="1.2">PUBLIC REPOS</text>
     <text x="368" y="186" class="mono" font-size="11" fill="#64748B">13 stars · 8 followers</text>
   </g>
@@ -54,7 +54,7 @@
   <g>
     <text x="928" y="150" class="sans" font-size="32" font-weight="800" fill="#7DD3FC">TypeScript</text>
     <text x="928" y="170" class="mono" font-size="11.5" fill="#E2E8F0" letter-spacing="1.2">TOP LANGUAGE</text>
-    <text x="928" y="186" class="mono" font-size="11" fill="#64748B">39.7% of public code</text>
+    <text x="928" y="186" class="mono" font-size="11" fill="#64748B">36.8% of public code</text>
   </g>
 
   <!-- Contribution Matrix Header -->
@@ -432,7 +432,7 @@
     <rect x="1068.5" y="290.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="1068.5" y="308.0" width="14" height="14" rx="2.5" fill="#1B4E82"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.1s" repeatCount="indefinite" /></rect>
     <rect x="1068.5" y="326.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
-    <rect x="1068.5" y="344.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
+    <rect x="1068.5" y="344.0" width="14" height="14" rx="2.5" fill="#1B4E82"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.18s" repeatCount="indefinite" /></rect>
     <rect x="1089.0" y="236.0" width="14" height="14" rx="2.5" fill="#0B192C"></rect>
     <rect x="1089.0" y="254.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
     <rect x="1089.0" y="272.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
@@ -442,31 +442,31 @@
     <rect x="1089.0" y="344.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
     <rect x="1109.5" y="236.0" width="14" height="14" rx="2.5" fill="#38BDF8"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.06s" repeatCount="indefinite" /></rect>
     <rect x="1109.5" y="254.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
-    <rect x="1109.5" y="272.0" width="14" height="14" rx="2.5" fill="#123052"></rect>
+    <rect x="1109.5" y="272.0" width="14" height="14" rx="2.5" fill="#38BDF8"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" begin="-3.14s" repeatCount="indefinite" /></rect>
   </g>
 
   <!-- Language Mix Bar -->
   <text x="64" y="384" class="mono" font-size="11.5" fill="#94A3B8" letter-spacing="1.4">LANGUAGE MIX · PUBLIC REPOSITORIES</text>
   <rect x="64" y="396" width="1072" height="10" rx="5" fill="#0B192C" />
   <g clip-path="url(#stackBarClip)">
-    <rect x="64.0" y="396" width="425.9" height="10" fill="#F8FAFC" />
-    <rect x="489.9" y="396" width="152.8" height="10" fill="#94A3B8" />
-    <rect x="642.7" y="396" width="150.1" height="10" fill="#38BDF8" />
-    <rect x="792.8" y="396" width="108.7" height="10" fill="#0284C7" />
-    <rect x="901.5" y="396" width="234.5" height="10" fill="#1B4E82" />
+    <rect x="64.0" y="396" width="394.2" height="10" fill="#F8FAFC" />
+    <rect x="458.2" y="396" width="243.9" height="10" fill="#94A3B8" />
+    <rect x="702.1" y="396" width="130.8" height="10" fill="#38BDF8" />
+    <rect x="832.9" y="396" width="95.2" height="10" fill="#0284C7" />
+    <rect x="928.1" y="396" width="207.9" height="10" fill="#1B4E82" />
   </g>
 
   <!-- Legend -->
   <g class="mono" font-size="11.5" fill="#CBD5E1">
     <circle cx="70.0" cy="428" r="4.5" fill="#F8FAFC" />
-    <text x="82.0" y="432">TypeScript 39.7%</text>
+    <text x="82.0" y="432">TypeScript 36.8%</text>
     <circle cx="234.4" cy="428" r="4.5" fill="#94A3B8" />
-    <text x="246.4" y="432">Rust 14.3%</text>
+    <text x="246.4" y="432">Rust 22.8%</text>
     <circle cx="354.4" cy="428" r="4.5" fill="#38BDF8" />
-    <text x="366.4" y="432">Java 14.0%</text>
+    <text x="366.4" y="432">Java 12.2%</text>
     <circle cx="474.4" cy="428" r="4.5" fill="#0284C7" />
-    <text x="486.4" y="432">HTML 10.1%</text>
-    <circle cx="594.4" cy="428" r="4.5" fill="#1B4E82" />
-    <text x="606.4" y="432">Other 21.9%</text>
+    <text x="486.4" y="432">HTML 8.9%</text>
+    <circle cx="587.0" cy="428" r="4.5" fill="#1B4E82" />
+    <text x="599.0" y="432">Other 19.4%</text>
   </g>
 </svg>
