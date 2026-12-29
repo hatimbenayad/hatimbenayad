@@ -26,21 +26,21 @@
   <circle cx="26" cy="57" r="3.4" fill="#B0832D" />
   <circle cx="39" cy="57" r="3.4" fill="#CEBF9F" />
   <circle cx="52" cy="57" r="3.4" fill="#E3DAC8" />
-  <text x="862" y="60.5" class="sans" font-size="9.5" font-weight="600" fill="#9A9183" text-anchor="end" letter-spacing="1.8">52-WEEK LIVE MATRIX &#183; SYNCED 2026-12-28</text>
+  <text x="862" y="60.5" class="sans" font-size="9.5" font-weight="600" fill="#9A9183" text-anchor="end" letter-spacing="1.8">52-WEEK LIVE MATRIX &#183; SYNCED 2026-12-29</text>
   <line x1="2" y1="75" x2="898" y2="75" stroke="#EAE3D4" stroke-width="1" />
 
   <!-- 4 Live KPI Columns -->
   <g transform="translate(38, 95)">
     <text x="0" y="0" class="sans" font-size="9" font-weight="600" fill="#9A9183" letter-spacing="1.6">CONTRIBUTIONS (52W)</text>
-    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">1,533</text>
-    <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">119d active · 8d streak</text>
+    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">1,557</text>
+    <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">120d active · 9d streak</text>
   </g>
   <line x1="242" y1="86" x2="242" y2="128" stroke="#E0D7C5" stroke-width="1" stroke-dasharray="2 4" />
 
   <g transform="translate(264, 95)">
     <text x="0" y="0" class="sans" font-size="9" font-weight="600" fill="#9A9183" letter-spacing="1.6">OPEN SOURCE</text>
     <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">11 External Repos</text>
-    <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">34 public · 11 stars</text>
+    <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">34 public · 13 stars</text>
   </g>
   <line x1="466" y1="86" x2="466" y2="128" stroke="#E0D7C5" stroke-width="1" stroke-dasharray="2 4" />
 
@@ -440,6 +440,7 @@
     <rect x="833.0" y="247.4" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
     <rect x="848.9" y="152.0" width="12.2" height="12.2" rx="2.6" fill="#8B631E"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" begin="-2.55s" repeatCount="indefinite" /></rect>
     <rect x="848.9" y="167.9" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
+    <rect x="848.9" y="183.8" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
   </g>
 
   <!-- Live Segmented Language Bar -->
