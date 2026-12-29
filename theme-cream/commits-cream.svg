@@ -32,14 +32,14 @@
   <!-- 4 Live KPI Columns -->
   <g transform="translate(38, 95)">
     <text x="0" y="0" class="sans" font-size="9" font-weight="600" fill="#9A9183" letter-spacing="1.6">CONTRIBUTIONS (52W)</text>
-    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">1,649</text>
+    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">1,660</text>
     <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">120d active · 9d streak</text>
   </g>
   <line x1="242" y1="86" x2="242" y2="128" stroke="#E0D7C5" stroke-width="1" stroke-dasharray="2 4" />
 
   <g transform="translate(264, 95)">
     <text x="0" y="0" class="sans" font-size="9" font-weight="600" fill="#9A9183" letter-spacing="1.6">OPEN SOURCE</text>
-    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">7 External Repos</text>
+    <text x="0" y="21" class="sans" font-size="17" font-weight="600" fill="#181613">4 External Repos</text>
     <text x="0" y="35" class="sans" font-size="9.5" fill="#9A9183">45 public · 13 stars</text>
   </g>
   <line x1="466" y1="86" x2="466" y2="128" stroke="#E0D7C5" stroke-width="1" stroke-dasharray="2 4" />
@@ -430,7 +430,7 @@
     <rect x="817.1" y="199.7" width="12.2" height="12.2" rx="2.6" fill="#EFECE4"></rect>
     <rect x="817.1" y="215.6" width="12.2" height="12.2" rx="2.6" fill="#D4B679"></rect>
     <rect x="817.1" y="231.5" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
-    <rect x="817.1" y="247.4" width="12.2" height="12.2" rx="2.6" fill="#D4B679"></rect>
+    <rect x="817.1" y="247.4" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
     <rect x="833.0" y="152.0" width="12.2" height="12.2" rx="2.6" fill="#EFECE4"></rect>
     <rect x="833.0" y="167.9" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>
     <rect x="833.0" y="183.8" width="12.2" height="12.2" rx="2.6" fill="#E5D8BC"></rect>

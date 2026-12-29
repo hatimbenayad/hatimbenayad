@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 508" width="900" height="508" role="img" aria-label="hatimbenayad — Live Public Contributions">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 358" width="900" height="358" role="img" aria-label="hatimbenayad — Live Public Contributions">
   <defs>
     <linearGradient id="pcBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FCFBF7" />
@@ -10,7 +10,7 @@
   </defs>
 
   <!-- Outer Card -->
-  <rect x="1" y="1" width="898" height="506" rx="14" fill="url(#pcBg)" stroke="#E3DCCB" stroke-width="1.25" />
+  <rect x="1" y="1" width="898" height="356" rx="14" fill="url(#pcBg)" stroke="#E3DCCB" stroke-width="1.25" />
 
   <!-- Header -->
   <g transform="translate(26, 20)">
@@ -28,7 +28,7 @@
   <g transform="translate(734, 24)">
     <rect x="0" y="0" width="140" height="26" rx="13" fill="#FDFCF9" stroke="#DFD5C0" stroke-width="1" />
     <circle cx="16" cy="13" r="3" fill="#B0832D" />
-    <text x="27" y="16.5" class="sans" font-size="9.5" font-weight="600" fill="#6F675B" letter-spacing="1.5">07 REPOSITORIES</text>
+    <text x="27" y="16.5" class="sans" font-size="9.5" font-weight="600" fill="#6F675B" letter-spacing="1.5">04 REPOSITORIES</text>
   </g>
 
   <circle cx="27" cy="70" r="2" fill="#B0832D" />
@@ -47,9 +47,9 @@
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">SPIN0ZAi/</text>
     <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
     <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix: limit cached uploaded photos to the 3 most recent</text>
+    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">feat(music): enhance music dock with autoplay fallback, E…</text>
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#10, #9, +3</text>
+    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#13, #12, +3</text>
   </g>
   <g transform="translate(26, 168)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
@@ -75,17 +75,6 @@
   </g>
   <g transform="translate(26, 268)">
     <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#B0832D" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">algo-solutions</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">Huerte/</text>
-    <rect x="228" y="12" width="52" height="20" rx="10" fill="#F5EFE1" stroke="#DFD3B8" stroke-width="1" />
-    <text x="254" y="25" class="sans" font-size="8" font-weight="700" fill="#9E7324" text-anchor="middle" letter-spacing="1">MERGED</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">docs(python): add one-line docstring to valid_braces in p…</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#751</text>
-  </g>
-  <g transform="translate(26, 318)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
     <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
     <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">OpenResearch</text>
     <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">alphaXiv/</text>
@@ -93,31 +82,13 @@
     <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
     <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#1469, #1467</text>
   </g>
-  <g transform="translate(26, 368)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FAF8F3" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">js</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">vulpi-apps/</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(api): preserve end-frame payload in Channel and creat…</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#52</text>
-  </g>
-  <g transform="translate(26, 418)">
-    <rect x="0" y="0" width="848" height="44" rx="8" fill="#FFFFFF" stroke="#E7E0D0" stroke-width="1" />
-    <circle cx="16" cy="22" r="3" fill="#D5CBBA" />
-    <text x="28" y="19" class="sans" font-size="12" font-weight="600" fill="#1C1915">t3code</text>
-    <text x="28" y="33" class="sans" font-size="10" fill="#9A9183">pingdotgg/</text>
-    <text x="296" y="25.5" class="sans" font-size="11.5" fill="#47423B">fix(server): add per-repository 404 cooldown to ThreadPul…</text>
-    <rect x="688" y="11" width="144" height="22" rx="11" fill="#F4EFE4" stroke="#E2D9C5" stroke-width="1" />
-    <text x="760" y="25" class="sans" font-size="9.5" font-weight="600" fill="#9E7324" text-anchor="middle">#60564</text>
-  </g>
 
   <!-- Footer Legend -->
-  <circle cx="38" cy="490" r="3" fill="#B0832D" />
-  <text x="47" y="493.5" class="sans" font-size="10" fill="#8C8375">Merged</text>
+  <circle cx="38" cy="340" r="3" fill="#B0832D" />
+  <text x="47" y="343.5" class="sans" font-size="10" fill="#8C8375">Merged</text>
 
-  <circle cx="105" cy="490" r="3" fill="#D5CBBA" />
-  <text x="114" y="493.5" class="sans" font-size="10" fill="#8C8375">Submitted / Open</text>
+  <circle cx="105" cy="340" r="3" fill="#D5CBBA" />
+  <text x="114" y="343.5" class="sans" font-size="10" fill="#8C8375">Submitted / Open</text>
 
-  <text x="874" y="493.5" class="sans" font-size="10" fill="#9A9183" text-anchor="end">github.com/hatimbenayad</text>
+  <text x="874" y="343.5" class="sans" font-size="10" fill="#9A9183" text-anchor="end">github.com/hatimbenayad</text>
 </svg>

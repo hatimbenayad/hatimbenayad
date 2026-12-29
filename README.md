@@ -45,10 +45,7 @@
     <a href="https://github.com/SPIN0ZAi/glowing-lilies/pulls?q=is%3Apr+author%3Ahatimbenayad">SPIN0ZAi/glowing-lilies (5 PRs)</a> ·
     <a href="https://github.com/SREGym/SREGym/pull/1288">SREGym/SREGym #1288</a> ·
     <a href="https://github.com/yagobski/agentleak/pull/162">yagobski/agentleak #162</a> ·
-    <a href="https://github.com/Huerte/algo-solutions/pull/751">Huerte/algo-solutions #751</a> ·
-    <a href="https://github.com/alphaXiv/OpenResearch/pulls?q=is%3Apr+author%3Ahatimbenayad">alphaXiv/OpenResearch (2 PRs)</a> ·
-    <a href="https://github.com/vulpi-apps/js/pull/52">vulpi-apps/js #52</a> ·
-    <a href="https://github.com/pingdotgg/t3code/pull/60564">pingdotgg/t3code #60564</a>
+    <a href="https://github.com/alphaXiv/OpenResearch/pulls?q=is%3Apr+author%3Ahatimbenayad">alphaXiv/OpenResearch (2 PRs)</a>
   </p>
   <!-- DYNAMIC-PR-LINKS:END -->
 </details>
