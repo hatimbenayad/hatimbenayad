@@ -24,10 +24,11 @@
     <a href="https://github.com/hatimbenayad/eyeproof"><strong>eyeproof</strong></a> ·
     <a href="https://github.com/hatimbenayad/cage"><strong>cage</strong></a> ·
     <a href="https://github.com/hatimbenayad/soctra"><strong>soctra</strong></a> ·
+    <a href="https://github.com/hatimbenayad/tinystack"><strong>tinystack</strong></a> ·
+    <a href="https://github.com/hatimbenayad/skim"><strong>skim</strong></a> ·
     <a href="https://github.com/hatimbenayad/pocket-pty"><strong>pocket-pty</strong></a> ·
     <a href="https://github.com/hatimbenayad/mcp-xray"><strong>mcp-xray</strong></a> ·
-    <a href="https://github.com/hatimbenayad/voxsh"><strong>voxsh</strong></a> ·
-    <a href="https://github.com/hatimbenayad/Agemax"><strong>Agemax</strong></a>
+    <a href="https://github.com/hatimbenayad/voxsh"><strong>voxsh</strong></a>
   </sub>
 </div>
 
